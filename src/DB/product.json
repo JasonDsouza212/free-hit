@@ -3832,4 +3832,11 @@
   "link": "https://typora.io/",
   "description": "A minimal markdown editor and reader equipped with file conversion feature."
 }
+  ,{
+    "productName": "Prism",
+    "category": "web",
+    "image": "https://thamaraiselvans2005.github.io/prism/icons/prism-192.png",
+    "link": "https://thamaraiselvans2005.github.io/prism/",
+    "description": "Free MIT-licensed tool to test translated UI text wrapping/clipping at different text sizes and check translation JSON files locally for missing keys and variables."
+  }
 ]
